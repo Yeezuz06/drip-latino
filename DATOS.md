@@ -15,7 +15,7 @@ Llena esta lista y pásamela (o edita directo). Las líneas son de `proyecto.htm
 | Dato | Valor | Dónde va |
 |---|---|---|
 | Tablero Jira (enlace público o de invitación) | `__________` | línea 287 (5.1) y línea 320 (Anexo A) |
-| Invitación a Slack / Teams | `__________` | línea 323 (Anexo D) |
+| Invitación al equipo de Microsoft Teams | `__________` | línea 323 (Anexo D) |
 | Repositorio GitHub | ✅ https://github.com/Yeezuz06/drip-latino | ya puesto (líneas 297 y 321) |
 | Sitio en GitHub Pages | ✅ https://yeezuz06.github.io/drip-latino/ | ya puesto (líneas 298 y 322) |
 | PR revisado | ✅ https://github.com/Yeezuz06/drip-latino/pull/1 | ya puesto (línea 321) |
@@ -28,7 +28,7 @@ Llena esta lista y pásamela (o edita directo). Las líneas son de `proyecto.htm
 | `jira-tablero.png` | Tablero con las HU asignadas a cada integrante | línea 288 (5.1) |
 | `jira-timeline.png` | Vista Timeline (Gantt) | línea 288 (5.1) |
 | `jira-burndown.png` | Burndown del sprint | línea 288 (5.1) |
-| `slack-canales.png` | Canales #general, #desarrollo, #cliente | línea 292 (5.2) |
+| `teams-canales.png` | Equipo “Drip Latino” con canales General, Desarrollo y Cliente | línea 292 (5.2) |
 | `github-pr.png` | PR #1 con la revisión aprobada | línea 293 (5.2) |
 | `github-ramas.png` (opcional) | Ramas `main` y `feature/hu-04-carrito` | línea 293 (5.2) |
 
