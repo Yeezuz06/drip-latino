@@ -19,13 +19,17 @@ const PRODUCTOS = [
 
 const fmt = (n) => "$" + n.toFixed(2);
 
+// Número de WhatsApp del negocio (formato internacional, sin "+"). Vacío = el cliente elige el contacto.
+const WHATSAPP = "";
+
 function leerCarrito() {
   try { return JSON.parse(localStorage.getItem("drip-carrito")) || []; } catch { return []; }
 }
 function guardarCarrito(c) {
   try { localStorage.setItem("drip-carrito", JSON.stringify(c)); } catch {}
 }
-let carrito = leerCarrito();
+// Descarta productos que ya no existen en el catálogo (evita errores con datos viejos)
+let carrito = leerCarrito().filter((i) => PRODUCTOS.some((p) => p.id === i.id) && i.cant > 0);
 
 function toast(msg) {
   const t = document.querySelector(".toast");
@@ -106,11 +110,18 @@ document.querySelector(".cart-items")?.addEventListener("click", (e) => {
 
 document.getElementById("checkout")?.addEventListener("click", () => {
   if (!carrito.length) return toast("Agrega productos primero");
+  const lineas = carrito.map((i) => {
+    const p = PRODUCTOS.find((x) => x.id === i.id);
+    return `• ${i.cant} × ${p.nombre} — ${fmt(p.precio * i.cant)}`;
+  });
+  const suma = carrito.reduce((s, i) => s + PRODUCTOS.find((x) => x.id === i.id).precio * i.cant, 0);
+  const msg = `Hola Drip Latino 👟, quiero hacer este pedido:\n${lineas.join("\n")}\nTotal: ${fmt(suma)}`;
+  window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`, "_blank");
   carrito = [];
   guardarCarrito(carrito);
   renderCarrito();
   abrirCarrito(false);
-  toast("¡Pedido registrado! Te contactaremos por WhatsApp ✅");
+  toast("¡Pedido enviado por WhatsApp! ✅");
 });
 
 renderCatalogo();
