@@ -14,7 +14,7 @@ Llena esta lista y pásamela (o edita directo). Las líneas son de `proyecto.htm
 
 | Dato | Valor | Dónde va |
 |---|---|---|
-| Tablero Jira | ✅ https://jesusantonio57651.atlassian.net/jira/software/projects/SCRUM/boards/1 | ya puesto (5.1 y Anexo A) |
+| Tablero Jira | ✅ https://jesusantonio57651.atlassian.net/jira/software/projects/DRIP/boards/1 | ya puesto (5.1 y Anexo A) |
 | Invitación al equipo de Microsoft Teams | `__________` | línea 323 (Anexo D) |
 | Repositorio GitHub | ✅ https://github.com/acamp26/Driplatino | ya puesto (líneas 297 y 321) |
 | Sitio en GitHub Pages | ✅ https://acamp26.github.io/Driplatino/ | ya puesto (líneas 298 y 322) |
