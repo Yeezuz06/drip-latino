@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guion de sustentación · Drip Latino</title>
+  <link rel="icon" href="img/logo.jpg">
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    .doc { max-width: 900px; margin: 0 auto; }
+    .doc h1 { font-size: 2rem; margin: 8px 0 4px; }
+    .doc h2 { font-size: 1.4rem; margin: 40px 0 10px; padding-bottom: 8px; border-bottom: 2px solid var(--blue); }
+    .doc p, .doc li { color: #d6dbe6; }
+    .doc ul, .doc ol { margin: 8px 0 12px 22px; }
+    .doc table { width: 100%; border-collapse: collapse; margin: 12px 0 20px; font-size: .92rem; }
+    .doc th, .doc td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+    .doc th { background: var(--bg-2); }
+    .table-wrap { overflow-x: auto; }
+    .meta { color: var(--muted); }
+    .bloque { border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); padding: 18px 22px; margin: 14px 0; }
+    .bloque h3 { margin: 0 0 6px; font-size: 1.1rem; }
+    .bloque .quien { font-size: .85rem; color: var(--blue-2); font-weight: 700; }
+    .print-btn { position: fixed; bottom: 20px; right: 20px; z-index: 60; }
+    @media print {
+      :root { --bg: #fff; --card: #fff; --bg-2: #eef1f7; --line: #c9cfdb; --text: #111; --muted: #444; }
+      body { background: #fff; color: #111; }
+      .nav, .print-btn, footer { display: none; }
+      .doc p, .doc li { color: #111; }
+      .bloque { break-inside: avoid; }
+      section { padding: 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="container">
+      <a href="index.html" class="brand"><img src="img/logo.jpg" alt="Logo Drip">DRIP LATINO</a>
+      <button class="menu-btn" aria-label="Abrir menú">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="registro.html">Registro</a></li>
+        <li><a href="proyecto.html">Proyecto</a></li>
+        <li><a href="sustentacion.html" class="active">Sustentación</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <button class="btn btn-primary print-btn" onclick="window.print()">🖨️ Guardar como PDF</button>
+
+  <section>
+    <div class="container doc">
+      <p class="meta">INF 224 — Metodología de Proyectos Informáticos · Grupo 10</p>
+      <h1>Guion de sustentación — Drip Latino · Shoes Care</h1>
+      <p class="meta">Duración: 15 minutos (12 de exposición + 3 de preguntas) · 8 diapositivas</p>
+
+      <h2>Agenda</h2>
+      <div class="table-wrap"><table>
+        <tr><th>#</th><th>Diapositiva</th><th>Expone</th><th>Tiempo</th><th>Acumulado</th></tr>
+        <tr><td>1</td><td>Portada y equipo</td><td>Arnold Campbell</td><td>0:30</td><td>0:30</td></tr>
+        <tr><td>2</td><td>Problema</td><td>[Integrante 2]</td><td>1:00</td><td>1:30</td></tr>
+        <tr><td>3</td><td>Scrum vs. Cascada</td><td>Arnold Campbell</td><td>1:30</td><td>3:00</td></tr>
+        <tr><td>4</td><td>Gantt y ruta crítica</td><td>[Integrante 2]</td><td>1:30</td><td>4:30</td></tr>
+        <tr><td>5</td><td>Mapa de calor de riesgos</td><td>[Integrante 4]</td><td>1:30</td><td>6:00</td></tr>
+        <tr><td>6</td><td>Plan de comunicación</td><td>[Integrante 4]</td><td>1:30</td><td>7:30</td></tr>
+        <tr><td>7</td><td>Demo en vivo</td><td>[Integrante 3]</td><td>3:30</td><td>11:00</td></tr>
+        <tr><td>8</td><td>Cierre</td><td>Arnold Campbell</td><td>1:00</td><td>12:00</td></tr>
+        <tr><td>—</td><td>Preguntas</td><td>Todos</td><td>3:00</td><td>15:00</td></tr>
+      </table></div>
+
+      <h2>Guion por diapositiva</h2>
+
+      <div class="bloque">
+        <span class="quien">1 · Arnold Campbell · 0:30</span>
+        <h3>Portada y equipo</h3>
+        <p>“Buenos días. Somos el grupo 10 y presentamos la plataforma web de Drip Latino, un emprendimiento panameño de cuidado de calzado. Yo soy Arnold, Scrum Master; [Integrante 2] es Product Owner; [Integrante 3] desarrolló y diseñó la interfaz; y [Integrante 4] estuvo a cargo de QA y documentación.”</p>
+      </div>
+
+      <div class="bloque">
+        <span class="quien">2 · [Integrante 2] · 1:00</span>
+        <h3>Problema</h3>
+        <p>“Drip Latino vende kits de limpieza y un servicio de limpieza profunda solo por mensajes en redes sociales. Eso genera cuatro problemas: pedidos que se pierden o se duplican, no hay catálogo con precios, no hay registro de clientes y no se mide la satisfacción. Nuestra solución es un sitio propio con catálogo, carrito, registro y encuesta, publicado en GitHub Pages.”</p>
+      </div>
+
+      <div class="bloque">
+        <span class="quien">3 · Arnold Campbell · 1:30</span>
+        <h3>Scrum vs. Cascada</h3>
+        <p>“Elegimos Scrum porque el cliente todavía estaba definiendo productos y precios: los requisitos iban a cambiar. Con Cascada habríamos entregado todo al final y encontrado los errores tarde. Con Scrum entregamos un incremento cada dos semanas y el cliente lo revisa en cada Sprint Review. Somos cuatro, un tamaño ideal para Scrum. Estimamos con Planning Poker y juicio de expertos: 61 puntos en 4 sprints, con una velocidad de 16 puntos por sprint.”</p>
+      </div>
+
+      <div class="bloque">
+        <span class="quien">4 · [Integrante 2] · 1:30</span>
+        <h3>Gantt y ruta crítica</h3>
+        <p>“El proyecto dura 9 semanas, del 14 de septiembre al 13 de noviembre. La ruta crítica recorre todos los sprints: backlog, diseño, catálogo y carrito, registro y publicación. Cada uno depende del anterior y no tiene holgura, así que cualquier retraso mueve la fecha final. Por eso dejamos un 15 % de horas de reserva. Los hitos son: H1 backlog aprobado, H2 prototipo, H3 MVP con catálogo y carrito, y H4 sitio publicado.”</p>
+      </div>
+
+      <div class="bloque">
+        <span class="quien">5 · [Integrante 4] · 1:30</span>
+        <h3>Mapa de calor de riesgos</h3>
+        <p>“Identificamos seis riesgos y los ubicamos por probabilidad e impacto. Tres son altos: R1, que un integrante se ausente por exámenes, lo mitigamos documentando todo en Jira y con programación en pareja; R2, que el cliente cambie requisitos a mitad de sprint, la regla es que los cambios entran al backlog y no al sprint en curso; y R3, perder código, lo evitamos con ramas y pull requests en GitHub.”</p>
+      </div>
+
+      <div class="bloque">
+        <span class="quien">6 · [Integrante 4] · 1:30</span>
+        <h3>Plan de comunicación</h3>
+        <p>“Cada conversación tiene su lugar: Jira para el trabajo y las decisiones, Slack con los canales #general, #desarrollo y #cliente, y GitHub para el código. Hacemos Daily de 15 minutos, Planning, Review con el cliente y Retrospectiva. Respondemos en menos de 24 horas. Los conflictos se resuelven por colaboración y con datos; si en 48 horas no hay acuerdo, decide el Product Owner en temas de producto y el Scrum Master en temas de proceso. Un ejemplo de negociación: en el Sprint 3 el cliente pidió pagos con tarjeta y acordamos pedido por WhatsApp para esta fase, dejando la pasarela para la fase 2.”</p>
+      </div>
+
+      <div class="bloque">
+        <span class="quien">7 · [Integrante 3] · 3:30</span>
+        <h3>Demo en vivo</h3>
+        <ol>
+          <li>Abrir <strong>yeezuz06.github.io/drip-latino</strong>: inicio, catálogo y el antes/después.</li>
+          <li>Agregar dos productos al carrito, mostrar el total y enviar el pedido: se abre WhatsApp con el resumen.</li>
+          <li>Ir a Registro: probar una cédula inválida (sale el error), luego <code>8-123-4567</code> y <code>PE-1-123</code>.</li>
+          <li>Mostrar el tablero de Jira (tareas asignadas, Timeline y burndown).</li>
+          <li>Mostrar los canales de Slack/Teams y el pull request #1 en GitHub.</li>
+        </ol>
+        <p><strong>Plan B:</strong> si falla el internet, abrir <code>index.html</code> desde la computadora y mostrar las capturas del informe (sección 5.1 y 5.2).</p>
+      </div>
+
+      <div class="bloque">
+        <span class="quien">8 · Arnold Campbell · 1:00</span>
+        <h3>Cierre</h3>
+        <p>“Nos llevamos tres ideas: Scrum nos permitió adaptarnos al cliente sin mover la fecha; los KPIs y la matriz de riesgos nos avisaron a tiempo; y la comunicación del equipo pesó tanto como el código. La siguiente fase incluye pasarela de pagos y panel de administración. Muchas gracias, ¿tienen preguntas?”</p>
+      </div>
+
+      <h2>Preguntas probables</h2>
+      <div class="table-wrap"><table>
+        <tr><th>Pregunta</th><th>Respuesta corta</th></tr>
+        <tr><td>¿Por qué no Kanban puro?</td><td>Necesitábamos entregas con fecha y revisión del cliente cada 2 semanas; Kanban lo usamos solo como tablero dentro de Scrum.</td></tr>
+        <tr><td>¿Cómo calcularon el esfuerzo?</td><td>4 personas × 10 h × 9 semanas = 360 h-persona; 61 puntos ≈ 5 h por punto, con 15 % de reserva.</td></tr>
+        <tr><td>¿Qué pasa si el SPI baja?</td><td>Si baja de 0.90 o la velocidad cae más de 20 %, reunión de ajuste: las historias “Could” pasan a la fase 2.</td></tr>
+        <tr><td>¿Por qué no hay base de datos ni pagos?</td><td>Quedaron fuera del alcance para cumplir la fecha; están documentados para la fase 2.</td></tr>
+        <tr><td>¿Cómo controlaron la calidad?</td><td>Definición de Terminado: pull request revisado, probado en móvil y escritorio, sin errores en consola y aprobado por el PO.</td></tr>
+        <tr><td>¿Cómo validan la cédula?</td><td>Formato panameño: número de provincia, PE, E o N, seguido de tomo y asiento, por ejemplo 8-123-4567.</td></tr>
+      </table></div>
+
+      <h2>Antes de entrar</h2>
+      <ul>
+        <li>Pestañas abiertas: diapositivas, sitio publicado, Jira, Slack/Teams y el PR #1.</li>
+        <li>Carrito vacío y formulario sin datos.</li>
+        <li>Ensayar una vez con cronómetro: 12 minutos máximo.</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <span>INF 224 — Metodología de Proyectos Informáticos</span>
+      <a href="proyecto.html">Ver el informe →</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
