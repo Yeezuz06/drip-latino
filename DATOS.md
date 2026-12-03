@@ -14,7 +14,7 @@ Llena esta lista y pásamela (o edita directo). Las líneas son de `proyecto.htm
 
 | Dato | Valor | Dónde va |
 |---|---|---|
-| Tablero Jira (enlace público o de invitación) | `__________` | línea 287 (5.1) y línea 320 (Anexo A) |
+| Tablero Jira | ✅ https://jesusantonio57651.atlassian.net/jira/software/projects/SCRUM/boards/1 | ya puesto (5.1 y Anexo A) |
 | Invitación al equipo de Microsoft Teams | `__________` | línea 323 (Anexo D) |
 | Repositorio GitHub | ✅ https://github.com/Yeezuz06/drip-latino | ya puesto (líneas 297 y 321) |
 | Sitio en GitHub Pages | ✅ https://yeezuz06.github.io/drip-latino/ | ya puesto (líneas 298 y 322) |
@@ -23,11 +23,10 @@ Llena esta lista y pásamela (o edita directo). Las líneas son de `proyecto.htm
 
 ## 3. Capturas (guárdalas en `img/capturas/` con estos nombres)
 
+✅ Ya están: jira-lista, jira-cronograma, jira-velocidad, github-ramas, github-pr, sitio-inicio.
+
 | Archivo | Qué mostrar | Dónde va |
 |---|---|---|
-| `jira-tablero.png` | Tablero con las HU asignadas a cada integrante | línea 288 (5.1) |
-| `jira-timeline.png` | Vista Timeline (Gantt) | línea 288 (5.1) |
-| `jira-burndown.png` | Burndown del sprint | línea 288 (5.1) |
 | `teams-canales.png` | Equipo “Drip Latino” con canales General, Desarrollo y Cliente | línea 292 (5.2) |
 | `github-pr.png` | PR #1 con la revisión aprobada | línea 293 (5.2) |
 | `github-ramas.png` (opcional) | Ramas `main` y `feature/hu-04-carrito` | línea 293 (5.2) |
