@@ -16,9 +16,9 @@ Llena esta lista y pásamela (o edita directo). Las líneas son de `proyecto.htm
 |---|---|---|
 | Tablero Jira | ✅ https://jesusantonio57651.atlassian.net/jira/software/projects/SCRUM/boards/1 | ya puesto (5.1 y Anexo A) |
 | Invitación al equipo de Microsoft Teams | `__________` | línea 323 (Anexo D) |
-| Repositorio GitHub | ✅ https://github.com/Yeezuz06/drip-latino | ya puesto (líneas 297 y 321) |
-| Sitio en GitHub Pages | ✅ https://yeezuz06.github.io/drip-latino/ | ya puesto (líneas 298 y 322) |
-| PR revisado | ✅ https://github.com/Yeezuz06/drip-latino/pull/1 | ya puesto (línea 321) |
+| Repositorio GitHub | ✅ https://github.com/acamp26/Driplatino | ya puesto (líneas 297 y 321) |
+| Sitio en GitHub Pages | ✅ https://acamp26.github.io/Driplatino/ | ya puesto (líneas 298 y 322) |
+| PR revisado | ✅ https://github.com/acamp26/Driplatino/pull/1 | ya puesto (línea 321) |
 | Número de WhatsApp del negocio (opcional) | `507__________` | `js/main.js` línea 23 (`const WHATSAPP = ""`), una vez fusionado el PR #1 |
 
 ## 3. Capturas (guárdalas en `img/capturas/` con estos nombres)
