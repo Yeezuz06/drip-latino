@@ -31,6 +31,10 @@
     .gantt td, .gantt th { text-align: center; min-width: 34px; }
     .gantt td:first-child, .gantt th:first-child { text-align: left; min-width: 220px; }
     .note { background: rgba(47,91,234,.12); border-left: 4px solid var(--blue); padding: 12px 16px; border-radius: 8px; margin: 12px 0; }
+    .shot { margin: 16px 0; }
+    .shot img { width: 100%; border: 1px solid var(--line); border-radius: 8px; }
+    .shot figcaption { font-size: .85rem; color: var(--muted); margin-top: 6px; text-align: center; }
+    @media print { .shot { break-inside: avoid; } }
     .print-btn { position: fixed; bottom: 20px; right: 20px; z-index: 60; }
     .wbs { list-style: none; margin-left: 0 !important; }
     .wbs ul { list-style: none; margin-left: 22px !important; border-left: 1px dashed var(--line); padding-left: 12px; }
@@ -290,10 +294,13 @@
       <h3>5.2 Entorno de colaboración</h3>
       <ul>
         <li><strong>Slack / Microsoft Teams:</strong> canales <code>#general</code>, <code>#desarrollo</code>, <code>#cliente</code> y reuniones diarias. <em>[Insertar captura]</em></li>
-        <li><strong>GitHub:</strong> repositorio con rama <code>main</code> (estable) y ramas <code>feature/…</code> por historia; cada cambio entra por pull request revisado. Las incidencias se registran como Issues. <em>[Insertar captura]</em></li>
+        <li><strong>GitHub:</strong> repositorio con rama <code>main</code> (estable) y ramas <code>feature/…</code> por historia; cada cambio entra por pull request revisado. Las incidencias se registran como Issues. Ver figuras siguientes.</li>
         <li><strong>Visual Studio Code + Live Server:</strong> entorno de desarrollo del sitio.</li>
         <li><strong>GitHub Pages:</strong> publicación del sitio.</li>
       </ul>
+      <figure class="shot"><img src="img/capturas/github-ramas.png" alt="Ramas main y feature/hu-04-carrito en GitHub"><figcaption>Ramas del repositorio: <code>main</code> estable y <code>feature/hu-04-carrito</code> con su pull request.</figcaption></figure>
+      <figure class="shot"><img src="img/capturas/github-pr.png" alt="Pull request #1 de la historia HU-04"><figcaption>Pull request #1 (HU-04): cambios, criterios de aceptación y Definición de Terminado.</figcaption></figure>
+      <figure class="shot"><img src="img/capturas/sitio-inicio.png" alt="Sitio publicado en GitHub Pages"><figcaption>Sitio publicado en GitHub Pages.</figcaption></figure>
       <p><strong>Repositorio:</strong> <a href="https://github.com/Yeezuz06/drip-latino">https://github.com/Yeezuz06/drip-latino</a><br>
          <strong>Sitio publicado:</strong> <a href="https://yeezuz06.github.io/drip-latino/">https://yeezuz06.github.io/drip-latino/</a></p>
 
